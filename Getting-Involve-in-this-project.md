@@ -1,0 +1,1 @@
+Hello @Andj, I am a Bamum and have been involved in testing this project on my OS. Mr. Charles introduced me and I have been longing on how I can contribute and participate in the development of the Bamum writing. Please I hope you will consider me in this project. Thanks in advance.
